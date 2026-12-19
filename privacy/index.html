@@ -40,7 +40,7 @@
 <main>
   <a class="back" href="/">&larr; Back to Memento</a>
   <h1>Privacy</h1>
-  <div class="date">Updated December 15, 2026</div>
+  <div class="date">Updated December 19, 2026</div>
 
   <p class="lead">Memento is a personal app. What you write in it belongs to you. This page says what we collect, why we collect it, which companies help us run Memento, how long we keep things, and how to get your data back or delete it.</p>
 
@@ -59,10 +59,10 @@
   <h2>What we collect</h2>
   <ul>
     <li><b>Your account.</b> Your email address and how you sign in (an email code, Apple, or Google). If you use Apple or Google, they share the identity details needed to sign you in.</li>
-    <li><b>What you write and do in Memento.</b> Your name and birthday from setup (the birthday powers your life-in-weeks and day counts), your Clarity answers and conversations, including completed conversations, your goals, plans, notes, reflections, check-ins and progress. If you sign in, this syncs to your account so you can restore it on another device.</li>
-    <li><b>Your chats with Memento.</b> Your conversations with Memento's AI, their titles, and the changes you make from them are stored in your account, so they appear on every device you sign in to.</li>
+    <li><b>What you write and do in Memento.</b> Your name and birthday from setup (the birthday powers your life-in-weeks and day counts), your Clarity answers and conversations, including completed conversations, your goals, plans, notes, reflections, check-ins and progress, and the answers you give so Memento can write your plan. For some goals those include your weight, height, sex, how active you are, whether you are pregnant or have had an eating disorder, how much debt you have and what you can pay toward it, or how much you drink. If you sign in, this syncs to your account so you can restore it on another device.</li>
+    <li><b>Your old chats with Memento.</b> The newest version of Memento has no chat. If you used the chat in an earlier version, your conversations with Memento's AI, their titles, and the changes you made from them are stored in your account. When you open the newest version, signed in and online, it deletes your old chats and their photos. We are also deleting them from our servers for everyone, including people who never open that version. This can't be undone.</li>
     <li><b>Team, if you join one.</b> Your teammates see your first name, color and Team photo, which days you did your main action or took a rest day, your current run of days, and your Team's total. They never see your goal, your actions, your notes, or anything else you write. Your first name appears in the nudges you send.</li>
-    <li><b>Photos you add.</b> Proof photos, your profile picture, your Team photo, and photos you send in a chat with Memento are stored in your account on our servers, so they appear on every device you sign in to. Only you can see them, except your Team photo, which your teammates see. A photo you send in a chat is also sent to our AI provider so it can reply.</li>
+    <li><b>Photos you add.</b> Proof photos, your profile picture, your Team photo, and photos you send in a chat with Memento are stored in your account on our servers, so they appear on every device you sign in to. Only you can see them, except your Team photo, which your teammates see. If your version of Memento still has the chat, a photo you send in it is also sent to our AI provider so it can reply.</li>
     <li><b>App blocking.</b> If you turn it on, your app usage is read on your phone: by Apple's Screen Time on iPhone, and through the Usage access permission you grant on Android. That data never leaves your device and we never receive it.</li>
     <li><b>App blocking and Screen Time on Android.</b> If you turn on app blocking, Memento uses Android's Accessibility service. It receives one thing: the name of the app that just came to the front of your screen. While a block is on (deep work, Block now, your schedule or a daily limit you set), Memento checks that name against what you chose to block and, if it's blocked, sends you to your home screen and shows Memento's block screen. Memento doesn't read what's on your screen or what you type, and app names stay on your phone. If you turn on Usage access for Screen Time, Memento reads how long you used each app from Android and shows it to you; those numbers stay on your phone too. Memento does save, with your account, when each block was on and what started it, so it can show your total blocked time. It never saves which apps you opened. You can turn off either permission any time in Android's settings.</li>
     <li><b>Reminders, if you turn them on.</b> A push address for your device, your time zone, your reminder settings, and the limited goal and day details needed to choose the right reminder. Turning notifications off in your phone's settings stops them showing but does not immediately delete the server registration; Memento removes it the next time it runs, or you can turn reminders off inside Memento.</li>
@@ -85,7 +85,7 @@
   <p>If you are in the EU or UK, our legal bases are: performing our contract with you (running the app you use), our legitimate interests (security, improving the app, and emailing you news and offers about Memento, which you can stop at any time, all balanced against your rights), your consent (reminders and the newsletter, which you can withdraw at any time), and legal obligations.</p>
 
   <h2>AI features</h2>
-  <p>When you use an AI feature, what it needs is sent through our server to Anthropic, the maker of Claude, to write the reply. Memento asks you before the first time it sends anything to Anthropic. For a chat with Memento, that is your message and the recent conversation, your plan and your last week, your Moons, your Mori answers if you gave them, the details needed for a change you ask for (such as your checklist or a setting), and a photo if you attach one. Before a message reaches the AI, a safety check reads it. If it shows signs of crisis, Memento shows help lines instead of a reply, and may pause your reminders for 24 hours. We keep only that pause, never what you wrote. Under Anthropic's commercial API terms, it does not use this to train its models, and it may keep it for a limited time for safety and abuse monitoring. AI replies can be wrong. Memento is not medical, mental-health, legal or financial advice.</p>
+  <p>When you use an AI feature, what it needs is sent through our server to Anthropic, the maker of Claude, to write the reply. Memento asks you before the first time it sends anything to Anthropic. If your version of Memento still has the chat, a chat sends your message and the recent conversation, your plan and your last week, your Moons, your Mori answers if you gave them, the details needed for a change you ask for (such as your checklist or a setting), and a photo if you attach one. A safety check reads what you type before it reaches the AI in a chat, in the Clarity conversation, when you set up a Moon, when you write your own next action in Steer, and when you add a detail to an action. Memento also checks your answers before it writes your plan. If something shows signs of crisis, Memento shows help lines instead, and may pause your reminders for 24 hours. The safety check keeps only that pause. Under Anthropic's commercial API terms, it does not use this to train its models, and it may keep it for a limited time for safety and abuse monitoring. AI replies can be wrong. Memento is not medical, mental-health, legal or financial advice.</p>
   <p>Background plan building stores its inputs, intermediate passes and result for up to about 25 hours so the work can finish while the app is closed, then removes them through scheduled cleanup.</p>
 
   <h2>Companies that help us run Memento</h2>
@@ -109,15 +109,17 @@
     <li><b>Your account and what you write:</b> until you delete it or delete your account.</li>
     <li><b>Recovery copies</b> of your synced data (to undo a bad sync): up to 30 days and a limited number, removed by scheduled cleanup.</li>
     <li><b>Background AI work:</b> up to about 25 hours.</li>
-    <li><b>Chats with Memento and their photos:</b> until you delete the chat, delete all chats, or delete your account.</li>
+    <li><b>Old chats with Memento and their photos:</b> until we delete them for everyone, or until you delete your account. The newest version of Memento deletes them when you open it, signed in and online. An earlier version still lets you delete them yourself.</li>
     <li><b>Proof photos and your profile picture:</b> until you delete them or delete your account.</li>
     <li><b>Daily AI message counts:</b> 14 days.</li>
+    <li><b>AI cost records:</b> what AI use cost us, under a scrambled code instead of your name or email, with nothing you wrote. We keep these for our own accounting, with no set end date.</li>
+    <li><b>Counters that keep AI use within fair limits, under a scrambled code:</b> about 40 days.</li>
     <li><b>Team nudges and votes:</b> up to 7 days. Your Team details: until you leave the Team or delete your account.</li>
     <li><b>A safety pause:</b> 24 hours.</li>
     <li><b>Error reports:</b> about 90 days.</li>
     <li><b>Reports</b> stay in GitHub as our support record, including your words, even after you delete your account. Photos and videos are deleted 90 days after the report is filed, or when you delete your account, whichever comes first. If you want a report removed, write to us.</li>
     <li><b>Purchase records:</b> as long as needed for refunds, tax, accounting and fraud prevention. Apple and Polar keep their own records.</li>
-    <li><b>After deleting your account:</b> a short receipt that a deletion happened, holding a scrambled code rather than your email or anything you wrote, so we can prove and finish it.</li>
+    <li><b>After deleting your account:</b> a short receipt that a deletion happened, holding a scrambled code rather than your email or anything you wrote, so we can prove and finish it. Our AI cost records stay too, also with nothing you wrote.</li>
   </ul>
 
   <h2>Your choices and rights</h2>
@@ -144,7 +146,7 @@
   <p>If you create a share link on the website, anyone with that link can see what you chose to share until you delete your account; copies posted elsewhere are controlled by that platform. For the Locked-In Guarantee, completing your main Action sends a proof identifier, the completion time and your time-zone offset, used only to count completion days, never the text of your goal or Action.</p>
 
   <h2>Changes</h2>
-  <p>If this page changes in a way that matters, we will tell you in the app before it takes effect, and update the date above.</p>
+  <p>If this page changes in a way that matters, we will tell you in the app before it takes effect, and update the date above. One exception: the chat was only in the beta, and we are deleting its old chats without a notice in the app.</p>
 
   <h2>Contact</h2>
   <p>Malik Peace · <a href="mailto:privacy@mementoapp.co">privacy@mementoapp.co</a></p>
